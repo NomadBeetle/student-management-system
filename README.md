@@ -34,7 +34,7 @@ CREATE TABLE students (
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/student-management-system.git](https://github.com/YOUR_USERNAME/student-management-system.git)
+   git clone [https://github.com/NomadBeetle/student-management-system](https://github.com/NomadBeetle/student-management-system)
    ```
 2. Make sure your MySQL server is running on `localhost:3006`.
 3. Update the database password inside `JDBC.java` to match your local MySQL setup.
