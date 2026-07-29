@@ -5,7 +5,7 @@ public class SMS {
 
     private static final String URL = "jdbc:mysql://localhost:3306/school_db";
     private static final String USER = "root";
-    private static final String PASSWORD = "iball@msi123";
+    private static final String PASSWORD = "Enter_Your_Password_Here";
 
     public static Connection gConnection() throws SQLException {
         return DriverManager.getConnection(URL, USER, PASSWORD);
